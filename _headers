@@ -8,3 +8,5 @@
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: same-origin
   X-Robots-Tag: noindex
+  Strict-Transport-Security: max-age=31536000
+  ! Access-Control-Allow-Origin
