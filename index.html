@@ -78,6 +78,10 @@
   /* 共通資料 */
   .docs { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
   @media (min-width: 760px) { .docs { grid-template-columns: 1fr 1fr; } }
+  .map { margin: 20px 0 0; background: #fff; border: 1px solid var(--line, #d8deea); border-radius: 12px; padding: 14px; }
+  .map h3 { margin: 0 0 10px; font-size: 18px; color: var(--navy); }
+  .map img { display: block; width: 100%; max-width: 720px; height: auto; margin: 0 auto; border: 1px solid #e3e7ef; }
+  .map figcaption { margin-top: 8px; font-size: 16px; color: var(--gray-text, #555); text-align: center; }
 
   /* フッター */
   .site-footer { margin-top: 40px; background: var(--gray-bg); border-top: 4px solid var(--navy); padding: 20px 0 28px; font-size: 16px; }
@@ -112,6 +116,11 @@
   <section aria-labelledby="common">
     <h2 class="sec" id="common">共通資料</h2>
     <ul class="docs" id="common-docs"></ul>
+    <figure class="map" id="map">
+      <h3>会場案内図</h3>
+      <a href="venue-map.png"><img src="venue-map.png" width="1600" height="2263" alt="会場案内図。校舎配置図に公開授業の教室、来校者駐車場、受付（玄関前）、開会行事の会場（視聴覚室）を示しています。"></a>
+      <figcaption>図を押すと大きく表示され、指で拡大できます。</figcaption>
+    </figure>
   </section>
 </main>
 
@@ -172,7 +181,6 @@ var CONFIG = {
   common: [
     { name: "開催要項・当日の日程", url: "https://drive.google.com/file/d/1tGH3Lq03COb_Q0lK3dIaMXRaACyrOrIB/view" },
     { name: "会場案内図（教室・駐車場）", url: "https://drive.google.com/file/d/1gzVYhntPsE4eifaXnyLcbyCJnsi_yaW8/view" },
-    { name: "会場案内図（画像）", url: "venue-map.png" },
     { name: "生成AIパイロット校の研究概要", url: "" },
     { name: "その他の配布資料", url: "" }
   ]
