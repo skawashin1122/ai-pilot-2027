@@ -86,6 +86,10 @@ h3.slot.s2 { background: linear-gradient(90deg, #d8434e, #f07a6a); }
 a.btn { background: linear-gradient(180deg, #1e93dc, var(--blue)); color: #fff; border: 0; box-shadow: 0 3px 0 var(--blue-dark); }
 a.btn:hover { background: linear-gradient(180deg, #1784cb, var(--blue-dark)); }
 a.btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--blue-dark); }
+/* 公開授業②のボタンは朱色 */
+.s2 + .cards a.btn { background: linear-gradient(180deg, #d6401f, #c4361b); box-shadow: 0 3px 0 #962812; }
+.s2 + .cards a.btn:hover { background: linear-gradient(180deg, #c4361b, #a92e16); }
+.s2 + .cards a.btn:active { box-shadow: 0 1px 0 #962812; }
 a.btn .kind { display: inline-block; white-space: nowrap; flex-shrink: 0; margin-left: .5em; font-size: 13px; background: var(--yellow); color: #3a2c00; border-radius: 6px; padding: 0 6px; }
 .btn.pending { background: var(--gray-bg); color: var(--gray-text); border: 2px dashed #c3ccd6; font-weight: 400; cursor: default; }
 
