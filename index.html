@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>授業公開 配布資料｜宮崎県立日南振徳高等学校</title>
+<style>
+  :root {
+    --navy: #12285a;
+    --blue: #2457a6;
+    --blue-dark: #1b4383;
+    --blue-pale: #eef3fb;
+    --line: #d3dceb;
+    --text: #1b2438;
+    --muted: #4a5568;
+    --gray-bg: #f1f3f6;
+    --gray-text: #5a6372;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: "BIZ UDPGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Meiryo", "Noto Sans JP", sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    color: var(--text);
+    background: #fff;
+  }
+  a { color: var(--blue-dark); }
+  :focus-visible { outline: 3px solid #f0a500; outline-offset: 2px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+
+  /* ヘッダー */
+  .site-header { background: var(--navy); color: #fff; padding: 20px 0 22px; }
+  .school { margin: 0; font-size: 16px; opacity: .95; }
+  .site-title { margin: 2px 0 6px; font-size: 26px; line-height: 1.4; font-weight: 700; letter-spacing: .02em; }
+  .nb { display: inline-block; }
+  .date { margin: 0; font-size: 17px; font-weight: 700; }
+  .lead { margin: 12px 0 0; font-size: 16px; background: rgba(255,255,255,.12); border-radius: 10px; padding: 10px 14px; }
+
+  /* ページ内メニュー */
+  .jump { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 4px; }
+  .jump a {
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    min-height: 52px; padding: 8px 10px; border-radius: 12px;
+    background: var(--blue-pale); border: 2px solid var(--blue); color: var(--blue-dark);
+    font-weight: 700; text-decoration: none; font-size: 16px;
+  }
+
+  /* 見出し */
+  h2.sec { margin: 32px 0 6px; font-size: 22px; color: var(--navy); border-left: 6px solid var(--blue); padding-left: 10px; line-height: 1.4; }
+  .sec-note { margin: 0 0 8px; color: var(--muted); font-size: 16px; }
+  h3.slot { margin: 22px 0 10px; font-size: 18px; color: var(--navy); background: var(--blue-pale); border-radius: 8px; padding: 8px 12px; }
+
+  /* カード */
+  .cards { display: grid; grid-template-columns: 1fr; gap: 14px; list-style: none; padding: 0; margin: 0; }
+  @media (min-width: 760px) { .cards { grid-template-columns: 1fr 1fr; } .site-title { font-size: 30px; } }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 16px; background: #fff; box-shadow: 0 1px 3px rgba(18,40,90,.06); display: flex; flex-direction: column; }
+  .card h4 { margin: 0 0 8px; font-size: 20px; line-height: 1.45; color: var(--navy); }
+  .meta { margin: 0 0 10px; display: grid; grid-template-columns: 5.5em 1fr; gap: 2px 8px; font-size: 16px; }
+  .meta dt { color: var(--muted); }
+  .meta dd { margin: 0; }
+  .summary { margin: 0 0 12px; font-size: 16px; }
+  .actions { margin-top: auto; display: grid; gap: 10px; }
+
+  /* ボタン */
+  .btn {
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    min-height: 52px; padding: 10px 14px; border-radius: 12px;
+    font-size: 17px; font-weight: 700; text-decoration: none; line-height: 1.4;
+  }
+  a.btn { background: var(--blue); color: #fff; border: 2px solid var(--blue); }
+  a.btn:hover { background: var(--blue-dark); }
+  a.btn .kind { display: inline-block; margin-left: .5em; font-size: 13px; border: 1px solid rgba(255,255,255,.8); border-radius: 6px; padding: 0 6px; }
+  .btn.pending { background: var(--gray-bg); color: var(--gray-text); border: 2px dashed #b9c0cc; font-weight: 400; cursor: default; }
+
+  /* 共通資料 */
+  .docs { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  @media (min-width: 760px) { .docs { grid-template-columns: 1fr 1fr; } }
+
+  /* フッター */
+  .site-footer { margin-top: 40px; background: var(--gray-bg); border-top: 4px solid var(--navy); padding: 20px 0 28px; font-size: 16px; }
+  .site-footer p { margin: 0 0 8px; }
+  .site-footer ul { margin: 6px 0 0; padding-left: 1.3em; }
+  .to-top { display: inline-block; margin-top: 12px; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <p class="school">宮崎県立日南振徳高等学校</p>
+    <h1 class="site-title"><span class="nb">生成AIパイロット校</span> <span class="nb">授業公開</span></h1>
+    <p class="date">令和9年1月19日（火）</p>
+    <p class="lead">本日の配布資料をご覧いただけます。見たい資料のボタンを押すと、PDFが開きます。ログインや保存は不要です。</p>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <nav class="jump" aria-label="ページ内の移動">
+    <a href="#lessons">公開授業の資料</a>
+    <a href="#common">共通資料<br>（日程・案内図）</a>
+  </nav>
+
+  <section aria-labelledby="lessons">
+    <h2 class="sec" id="lessons">公開授業の資料</h2>
+    <p class="sec-note">授業ごとに、学習指導案と授業資料をご覧いただけます。</p>
+    <div id="lesson-groups"></div>
+  </section>
+
+  <section aria-labelledby="common">
+    <h2 class="sec" id="common">共通資料</h2>
+    <ul class="docs" id="common-docs"></ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>宮崎県立日南振徳高等学校</strong><br>宮崎県日南市大字板敷410番地　TEL 0987-25-1107</p>
+    <p>資料閲覧のご案内</p>
+    <ul>
+      <li>資料は閲覧のみです。ログイン、ファイルの保存、アプリのインストールは必要ありません。</li>
+      <li>PDFを閉じるときは、ブラウザの「戻る」（← ボタン）でこのページに戻れます。</li>
+      <li>「準備中」の資料は、公開され次第このページに掲載します。</li>
+    </ul>
+    <a class="to-top" href="#top">↑ ページの先頭へ戻る</a>
+    <p style="margin-top:12px;color:var(--muted)">最終更新：<span id="updated"></span></p>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   ▼ 資料の追加・差し替えは、この CONFIG の中だけを書き換えてください ▼
+   ・url に PDF の共有リンク（「リンクを知っている全員」で共有したもの）を入れると
+     ボタンになります。url を "" のままにすると「準備中」と表示されます。
+   ・文字は " " で囲み、行の最後の , を消さないようにしてください。
+   ===================================================================== */
+var CONFIG = {
+  updated: "令和8年12月15日",
+
+  slots: [
+    { name: "公開授業①", time: "9:50～10:40（2校時）" },
+    { name: "公開授業②", time: "10:50～11:40（3校時）" }
+  ],
+
+  lessons: [
+    { slot: 0, title: "2年 福祉「移動介助」", subject: "福祉（生活支援技術）", teacher: "吉村 高広", room: "C棟「福祉2」",
+      summary: "生成AIを活用して移動介助の手順と留意点を確かめ、安全で利用者に寄り添った介助の方法を考えます。", /* 仮・要確認 */
+      plan: "", material: "" },
+    { slot: 0, title: "1年 機械「力のモーメント」", subject: "工業（機械設計）", teacher: "柄本 武虎", room: "B棟「機械1」",
+      summary: "生成AIを活用して、力のモーメントの考え方を身近な例と結び付け、理解を深めます。", /* 仮・要確認 */
+      plan: "", material: "" },
+    { slot: 0, title: "2年 情報「情報セキュリティ」", subject: "商業（ネットワーク管理）", teacher: "河野 真一", room: "商業棟「プレゼンテーションルーム」",
+      summary: "先輩が作ったWebサイトを診断ツールで点検し、生成AIと対話しながら、安全に公開するための改善策を考えます。",
+      plan: "https://drive.google.com/file/d/1GptkVjQO6QbbIsHEhpfReIfsIqby5-ad/view", material: "" },
+    { slot: 1, title: "1年 電気「静電気」", subject: "工業（電気回路）", teacher: "藤島 旺志", room: "B棟「電気1」",
+      summary: "生成AIを活用して、静電気が起こる仕組みを身近な現象と結び付けて考えます。", /* 仮・要確認 */
+      plan: "", material: "" },
+    { slot: 1, title: "1年 農業「肥料について」", subject: "農業（農業と環境）", teacher: "小菅 水暉", room: "C棟「地農1」",
+      summary: "生成AIを活用して、肥料の種類と働きを調べ、作物に合った使い方を考えます。", /* 仮・要確認 */
+      plan: "", material: "" },
+    { slot: 1, title: "2年 情報「免疫」", subject: "理科（生物）", teacher: "黒田 将吾", room: "C棟「情ソ2」",
+      summary: "生成AIを活用して、体を守る免疫の仕組みを整理し、理解を深めます。", /* 仮・要確認 */
+      plan: "", material: "" },
+    { slot: 1, title: "2年 商業「プロモーション政策」", subject: "商業（マーケティング）", teacher: "髙田 智仁", room: "商業棟「情報処理実習室」",
+      summary: "生成AIを活用して、商品の魅力を伝えるプロモーションの方法を考えます。", /* 仮・要確認 */
+      plan: "", material: "" }
+  ],
+
+  common: [
+    { name: "開催要項・当日の日程", url: "https://drive.google.com/file/d/1tGH3Lq03COb_Q0lK3dIaMXRaACyrOrIB/view" },
+    { name: "会場案内図（教室・駐車場）", url: "https://drive.google.com/file/d/1gzVYhntPsE4eifaXnyLcbyCJnsi_yaW8/view" },
+    { name: "生成AIパイロット校の研究概要", url: "" },
+    { name: "その他の配布資料", url: "" }
+  ]
+};
+/* ===================== ▲ 書き換えはここまで ▲ ===================== */
+
+(function () {
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function isUrl(u) { return /^https?:\/\//.test((u || "").trim()); }
+  function shortName(title) { var m = title.match(/「(.+)」/); return m ? m[1] : title; }
+
+  function button(label, url) {
+    if (isUrl(url)) {
+      var a = el("a", "btn", label);
+      a.href = url.trim();
+      a.rel = "noopener";
+      var k = el("span", "kind", "PDF");
+      a.appendChild(k);
+      return a;
+    }
+    var s = el("span", "btn pending");
+    s.setAttribute("aria-disabled", "true");
+    s.textContent = label.replace(/を見る$/, "") + "：準備中";
+    return s;
+  }
+
+  var groups = document.getElementById("lesson-groups");
+  CONFIG.slots.forEach(function (slot, i) {
+    groups.appendChild(el("h3", "slot", slot.name + "　" + slot.time));
+    var ul = el("ul", "cards");
+    CONFIG.lessons.filter(function (l) { return l.slot === i; }).forEach(function (l) {
+      var li = el("li", "card");
+      li.appendChild(el("h4", null, l.title));
+      var dl = el("dl", "meta");
+      [["教科・科目", l.subject], ["担当", l.teacher], ["時間", slot.time], ["教室", l.room]].forEach(function (r) {
+        dl.appendChild(el("dt", null, r[0]));
+        dl.appendChild(el("dd", null, r[1]));
+      });
+      li.appendChild(dl);
+      if (l.summary) li.appendChild(el("p", "summary", l.summary));
+      var act = el("div", "actions");
+      var n = shortName(l.title);
+      act.appendChild(button("学習指導案（" + n + "）を見る", l.plan));
+      act.appendChild(button("授業資料（" + n + "）を見る", l.material));
+      li.appendChild(act);
+      ul.appendChild(li);
+    });
+    groups.appendChild(ul);
+  });
+
+  var docs = document.getElementById("common-docs");
+  CONFIG.common.forEach(function (d) {
+    var li = el("li");
+    li.appendChild(button(d.name + "を見る", d.url));
+    docs.appendChild(li);
+  });
+
+  document.getElementById("updated").textContent = CONFIG.updated;
+})();
+</script>
+<noscript>
+  <p class="wrap">このページを表示するには、ブラウザの JavaScript を有効にしてください。</p>
+</noscript>
+</body>
+</html>
