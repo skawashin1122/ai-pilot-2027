@@ -81,6 +81,16 @@
   .map { margin: 20px 0 0; background: #fff; border: 1px solid var(--line, #d8deea); border-radius: 12px; padding: 14px; }
   .map h3 { margin: 0 0 10px; font-size: 18px; color: var(--navy); }
   .map img { display: block; width: 100%; max-width: 720px; height: auto; margin: 0 auto; border: 1px solid #e3e7ef; }
+  .pm { margin: 20px 0 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .pm h3 { margin: 0 0 8px; font-size: 18px; color: var(--navy); }
+  .pm-venue, .pm-note { margin: 0 0 10px; font-size: 16px; }
+  .pm-note { margin: 10px 0 0; color: var(--muted); }
+  .pm-list { list-style: none; margin: 0; padding: 0; }
+  .pm-list li { display: grid; grid-template-columns: 7.2em 1fr; gap: 4px 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .pm-time { font-weight: 700; color: var(--navy); white-space: nowrap; }
+  .pm-what { font-weight: 700; }
+  .pm-sub { grid-column: 1 / -1; white-space: pre-line; font-size: 16px; color: var(--muted); }
+  .pm-list .btn { grid-column: 1 / -1; margin-top: 6px; }
   .map figcaption { margin-top: 8px; font-size: 16px; color: var(--gray-text, #555); text-align: center; }
 
   /* フッター */
@@ -104,7 +114,7 @@
 <main class="wrap" id="top">
   <nav class="jump" aria-label="ページ内の移動">
     <a href="#lessons">公開授業の資料</a>
-    <a href="#common">共通資料<br>（日程・案内図）</a>
+    <a href="#common">共通資料<br>（案内図・午後の日程）</a>
   </nav>
 
   <section aria-labelledby="lessons">
@@ -121,6 +131,12 @@
       <a href="venue-map.png"><img src="venue-map.png" width="1600" height="2263" alt="会場案内図。校舎配置図に公開授業の教室、来校者駐車場、受付（玄関前）、開会行事の会場（視聴覚室）を示しています。"></a>
       <figcaption>図を押すと大きく表示され、指で拡大できます。</figcaption>
     </figure>
+    <div class="pm" id="afternoon">
+      <h3>午後の日程</h3>
+      <p class="pm-venue">会場：<strong>小村寿太郎記念館 大会議室</strong><br>宮崎県日南市飫肥4丁目2-20-1<br>TEL 0987-25-1905</p>
+      <ol class="pm-list" id="pm-list"></ol>
+      <p class="pm-note">昼食・移動は各自でお願いします（11:40～13:10）。駐車場は記念館周辺の駐車場をご利用ください。</p>
+    </div>
   </section>
 </main>
 
@@ -178,6 +194,13 @@ var CONFIG = {
       plan: "", material: "" }
   ],
 
+  /* 午後の日程（doc に配布資料の共有リンクを入れるとボタンになる。"" なら「準備中」） */
+  afternoon: [
+    { time: "13:10～14:00", title: "研究協議", note: "授業者による説明、質疑応答・意見交換" },
+    { time: "14:00～14:10", title: "休憩", note: "" },
+    { time: "14:10～15:30", title: "講評・基調講演", note: "講師：中京大学 教養教育研究院 教授\n泰山 裕 様", doc: "" },
+    { time: "15:30～15:40", title: "閉会", note: "" }
+  ],
   common: [
     { name: "開催要項・当日の日程", url: "https://drive.google.com/file/d/1tGH3Lq03COb_Q0lK3dIaMXRaACyrOrIB/view" },
     { name: "会場案内図（教室・駐車場）", url: "https://drive.google.com/file/d/1gzVYhntPsE4eifaXnyLcbyCJnsi_yaW8/view" }
@@ -240,6 +263,16 @@ var CONFIG = {
     var li = el("li");
     li.appendChild(button(d.name + "を見る", d.url));
     docs.appendChild(li);
+  });
+
+  var pm = document.getElementById("pm-list");
+  CONFIG.afternoon.forEach(function (a) {
+    var li = el("li");
+    li.appendChild(el("span", "pm-time", a.time));
+    li.appendChild(el("span", "pm-what", a.title));
+    if (a.note) li.appendChild(el("span", "pm-sub", a.note));
+    if (a.doc !== undefined) li.appendChild(button("配布資料を見る", a.doc));
+    pm.appendChild(li);
   });
 
   document.getElementById("updated").textContent = CONFIG.updated;
